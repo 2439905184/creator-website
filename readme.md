@@ -13,6 +13,6 @@
 ## 创作教程
 
 ## 创作者变现
-    <a href="https://azz.net">爱赞助</a>
-</body>
-</html>
+[爱赞助](https://azz.net)
+[爱发电]()
+[patreon]()
